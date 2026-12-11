@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Hypertrophy-app/.github/main/assets/wordmark.png" alt="Hypertrophy" width="420" />
+<img src="https://raw.githubusercontent.com/Hypertrophy-app/.github/main/assets/wordmark.png"/>
 
 **Offline-first strength training for Android.**
 
-<sub>[hypertrophy.app](https://hypertrophy.app) &nbsp;&middot;&nbsp; [Issues](https://github.com/Hypertrophy-app/hypertrophy-android/issues) &nbsp;&middot;&nbsp; [Releases](https://github.com/Hypertrophy-app/hypertrophy-android/releases)</sub>
+<sub>[hypertrophy-app.pages.dev](https://hypertrophy-app.pages.dev) &nbsp;&middot;&nbsp; [Issues](https://github.com/Hypertrophy-app/hypertrophy-android/issues) &nbsp;&middot;&nbsp; [Releases](https://github.com/Hypertrophy-app/hypertrophy-android/releases)</sub>
 
 </div>
 
@@ -42,8 +42,8 @@ storage, and the network is an optional convenience rather than a dependency.
    raw is stored or transmitted.
 3. **No paid utilities.** No paid APIs, no paid SaaS, no cloud build services.
    Pose detection, voice, and rendering run on the device.
-4. **One design language.** Phoenix UI: Obsidian Forge and Daylight Ash, Space
-   Grotesk, Plus Jakarta Sans, JetBrains Mono.
+4. **One design language.** Phoenix UI: Obsidian Forge and Daylight Ash, Hanken
+   Grotesk.
 
 ## Contributing
 
