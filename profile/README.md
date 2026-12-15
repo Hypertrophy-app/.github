@@ -51,5 +51,6 @@ Read [`CONTRIBUTING.md`](https://github.com/Hypertrophy-app/hypertrophy-android/
 before opening a pull request. Report security issues privately as described in
 [`SECURITY.md`](https://github.com/Hypertrophy-app/hypertrophy-android/blob/main/SECURITY.md).
 
+---
 
 <img src="https://raw.githubusercontent.com/Hypertrophy-app/.github/refs/heads/main/assets/ascii-art-text.png"/>
